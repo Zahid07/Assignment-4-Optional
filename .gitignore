@@ -1,0 +1,22 @@
+# Compiled binary
+matmul
+
+# Result files (generated during testing)
+data/*/result.raw
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build artifacts
+build/
+*.o
+*.a
+*.so
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
